@@ -83,8 +83,10 @@ public class Project {
         if(this.techStack == null){
             this.techStack = new ArrayList<>();
         }
-
-        this.techStack.addAll(techStack);
+        this.techStack.clear();
+        if(techStack != null) {
+            this.techStack.addAll(techStack);
+        }
     }
 
     public Developer getOwner() {
